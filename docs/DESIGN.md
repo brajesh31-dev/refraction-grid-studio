@@ -1,0 +1,4 @@
+# Visual system
+Original graphite, cobalt and pale electric yellow suggest projection fields rather than commercial photography. System serif headlines pair with small monospaced measurement labels. An asymmetric hero contrasts one original dense lattice plate against a short studio statement. The archive uses four distinct original field studies, each with different coefficient, color and density, plus original cover and mark.
+The bench has a calm technical composition: native controls with explicit draft status, numeric receipt, then identical reference and applied viewboxes side by side on wide screens. At narrow widths both diagrams stack naturally, retaining equal normalized geometry. No hidden overflow or screenshot-only interaction. Source is native HTML/CSS/ES modules and SVG with no runtime dependency.
+The public Optique Framer listing informed broad image-led editorial hierarchy only; all identity, artwork, layout and text are independently authored.
