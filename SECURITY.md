@@ -1,0 +1,3 @@
+# Security
+The app accepts only bounded native range, sample density and an allowlisted preset identifier. The SVG renderer creates namespace-specific elements and explicitly sets numeric attributes; text is rendered with textContent. No user secrets, account, persistent storage, uploads, external runtime calls or service endpoints exist.
+Report reproducible concerns privately using repository security reporting if available, or a minimal issue without secrets. Include affected commit, browser and synthetic settings. The workflow uses scoped Pages permissions and pinned test-only tooling; CodeQL checks authored JavaScript and Actions. No claim of complete security is made.
