@@ -1,0 +1,2 @@
+# Contributing
+Preserve the fictional abstract image-making scope. Do not import external templates, photographs, fonts, source or claims of real optical calibration. Model changes must update both the independent polar fixture and actual browser geometry assertions. Keep numeric receipts, native controls, draft isolation and accessible text descriptions. Verify Node tests and hosted-style browser cases before proposing changes. Document tested settings, expected coordinates, viewport and motion preference. No package release or license grant is implied.
