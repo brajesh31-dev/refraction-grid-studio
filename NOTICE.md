@@ -1,0 +1,2 @@
+# Original work and limits
+Refraction Grid Studio is fictional. Code, SVG art and copy were authored independently. The official Framer Optique listing was used only for broad editorial portfolio hierarchy; no proprietary source, exact layout, text or artwork was copied. System fonts are supplied by visitors' environments, not distributed. No actual optical calibration, physical engineering, client claims, transactions, audio, release, package distribution or license grant is included.
