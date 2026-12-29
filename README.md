@@ -41,7 +41,15 @@ npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund pl
 CHROMIUM_PATH=/path/to/chrome npm run test:browser
 ```
 
-The Pages workflow verifies both before deploying; security scanning uses JavaScript and Actions with full extractor opt-in. Hosted results must be checked at the actual commit.
+The Pages workflow verifies both before deploying; security scanning uses JavaScript and Actions with full extractor opt-in. The observed hosted and independent replay evidence is recorded below.
+
+## Verified deployment (2026-12-29)
+
+The exact original 36-file source commit [be28f3d](https://github.com/brajesh31-dev/refraction-grid-studio/commit/be28f3d0babe581d04ca69b6327ffcfff8f275df) passed [Pages 52514552139](https://github.com/brajesh31-dev/refraction-grid-studio/actions/runs/52514552139): both Node suites, the actual Chromium fixture at eight viewport/motion combinations and verified artifact deployment. [CodeQL 52514552173](https://github.com/brajesh31-dev/refraction-grid-studio/actions/runs/52514552173) passed both analyses and uploaded results; logs confirm 4/4 JavaScript and 2/2 Actions files extracted. The original six-entry sitemap was independently reconciled with all six canonical pages. A separate exact-rational BigInt coordinate oracle checked all 244 settings and 59,780 transformed field samples including row and column polylines, for 142,252 assertions. Maximum numerical difference was approximately 2.22×10⁻¹⁶.
+
+Independent live replay confirmed default 5×5/0 has 25 points, 10 polylines, 17 samples per line and corner SVG coordinates (320,320), with reference and warped fields equal. Native End changed the draft coefficient without changing applied geometry; Apply +30 mapped the corner to (356,356), normalized ratio 1.300, displacement 0.4243, interior source (0.5,0.5) to (264.5,264.5) and preserved center (200,200). Home and density 9×9 followed by Apply −30 produced 81 points, 18 polylines with 17 samples each, corner (284,284), ratio 0.700 and unchanged reference corner (320,320). Undo restored +30; Reset restored neutral/did not leave Undo enabled. All four archive illustrations loaded, and its outward preset entered 7×7/+25 with 49 points, corner (350,350), ratio 1.250 and displacement 0.3536. No desktop document overflow or app-origin error was observed.
+
+A dated GitHub check showed zero open code scanning, dependency vulnerability, malware and secret scanning alerts, only main and no open pull requests or issues. These results verify this synthetic coordinate graphic and its tested interactions, not physical optics, calibration, security guarantees or blanket accessibility conformity.
 
 ## Provenance
 Official Framer marketplace [Optique](https://www.framer.com/marketplace/templates/optique/) influenced only broad visual hierarchy: image-led studio portfolio, archive and editorial explanation. No design files, actual page compositions, code, text or assets were copied. The original site artwork is independently drawn SVG, with local system type and no external runtime calls. No clients, transactions, licensing grant, release, audio or package registry distribution is included.
