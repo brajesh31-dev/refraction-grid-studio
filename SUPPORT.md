@@ -1,0 +1,2 @@
+# Support
+For a coordinate discrepancy report coefficient, density, reference and applied values, affected commit and browser. For layout reports include viewport and motion preference. Use the issue template for reproducible behavior and Discussions if enabled for conceptual questions. No personal records are needed. The tool is a synthetic mathematical graphic, not real optical measurement or a commercial service.
